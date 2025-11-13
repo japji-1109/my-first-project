@@ -1,2 +1,1 @@
-This a text file
-Added new lines
+Hello from User A
